@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заказ чая</title>
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <a href="./index.html"><img src="./img/logo.png" alt="На главную"></a>
+            <h2>Сайт о Максичае</h2>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./sorta.html">Сорта чая</a></li>
+                <li><a href="./istoriya.html">История чая</a></li>
+                <li><a href="./zavarivanie.html">Заваривание</a></li>
+                <li><a href="./posuda.html">Чайная посуда</a></li>
+                <li><a href="./shop.html">Магазин</a></li>
+                <li><a class="active" href="./order.html">Заказ чая</a></li>
+                <li><a href="./program.html">О студенте</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Заказ чая</h1>
+            <p>Отправка заказа на удалённый сервер. Все поля уже заполнены значениями по умолчанию — можно сразу нажать «Отправить».</p>
+
+            <form action="https://www.bing.com/search" method="get" target="_blank">
+                <input type="hidden" name="q" value="search">
+
+                <label>Имя покупателя (text):
+                    <input type="text" name="customer_name" value="Станислав">
+                </label>
+
+                <label>Количество, грамм (number):
+                    <input type="number" name="tea_grams" value="100" min="50" step="50">
+                </label>
+
+                <p>Сорт чая (radio):</p>
+                <label><input type="radio" name="tea_type" value="black" checked> Чёрный</label>
+                <label><input type="radio" name="tea_type" value="green"> Зелёный</label>
+                <label><input type="radio" name="tea_type" value="oolong"> Улун</label>
+
+                <p>Добавки (checkbox):</p>
+                <label><input type="checkbox" name="additions" value="lemon" checked> Лимон</label>
+                <label><input type="checkbox" name="additions" value="mint"> Мята</label>
+                <label><input type="checkbox" name="additions" value="sugar" checked> Сахар</label>
+
+                <label>Дата доставки (date):
+                    <input type="date" name="delivery_date" value="2026-12-20">
+                </label>
+
+                <label>Комментарий:
+                    <textarea name="comment">Позвонить перед доставкой</textarea>
+                </label>
+
+                <input type="reset" value="Вернуть значения по умолчанию">
+                <input type="submit" value="Отправить">
+            </form>
+        </main>
+
+        <footer>
+            Попов Станислав, 2007 г.р., группа Марширова В. В.
+        </footer>
+
+    </div>
+</body>
+</html>

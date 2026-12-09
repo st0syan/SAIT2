@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Ассам",
+    "vendor_code": "101",
+    "description": "Чёрный индийский чай, крепкий и солодовый",
+    "price": 450,
+    "img": "./img/assam.png"
+  },
+  {
+    "id": "2",
+    "title": "Дарджилинг",
+    "vendor_code": "102",
+    "description": "Чёрный индийский чай с цветочным ароматом",
+    "price": 890,
+    "img": "./img/dardzhiling.png"
+  },
+  {
+    "id": "3",
+    "title": "Цейлонский",
+    "vendor_code": "103",
+    "description": "Чёрный чай со Шри-Ланки, хорош с лимоном",
+    "price": 520,
+    "img": "./img/ceilon.png"
+  },
+  {
+    "id": "4",
+    "title": "Кенийский",
+    "vendor_code": "104",
+    "description": "Чёрный чай из Кении, яркий и бодрящий",
+    "price": 380,
+    "img": "./img/kenia.png"
+  },
+  {
+    "id": "5",
+    "title": "Лунцзин",
+    "vendor_code": "201",
+    "description": "Зелёный китайский чай с ореховым вкусом",
+    "price": 1200,
+    "img": "./img/lunczin.png"
+  },
+  {
+    "id": "6",
+    "title": "Билочунь",
+    "vendor_code": "202",
+    "description": "Зелёный китайский чай с фруктовыми нотами",
+    "price": 1300,
+    "img": "./img/bilochyn.png"
+  },
+  {
+    "id": "7",
+    "title": "Сенча",
+    "vendor_code": "203",
+    "description": "Зелёный японский чай с травяным вкусом",
+    "price": 980,
+    "img": "./img/sencha.png"
+  },
+  {
+    "id": "8",
+    "title": "Матча",
+    "vendor_code": "204",
+    "description": "Японский порошковый чай, его взбивают венчиком",
+    "price": 2400,
+    "img": "./img/matcha.png"
+  },
+  {
+    "id": "9",
+    "title": "Те Гуань Инь",
+    "vendor_code": "301",
+    "description": "Улун с ароматом сирени",
+    "price": 1100,
+    "img": "./img/teguan.png"
+  },
+  {
+    "id": "10",
+    "title": "Да Хун Пао",
+    "vendor_code": "302",
+    "description": "Тёмный улун с нотами карамели",
+    "price": 1600,
+    "img": "./img/dahun.png"
+  }
+]
